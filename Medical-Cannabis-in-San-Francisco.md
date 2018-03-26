@@ -11,9 +11,10 @@ While the use of medical marijuana may vary from state to state, following are s
 * Poor Appetite
 
 In order to take MMJ infused products in CA, you must first get enrolled in your state medical cannabis program. Usually, such programs are run by California Department of Public Health (CDPH). You're also required to get your prescription forms signed by a legal MMJ doctor. You then need to visit your state health department along with your prescription forms and original documents, such as photo ID proof, residence proof, etc. to obtain a medical marijuana card.
+
 ![San Francisco Medical Center](https://s.hdnux.com/photos/62/21/16/13177781/5/1024x1024.jpg)
 
-After obtaining your MMJ card, you can visit a legal pot shop to buy medical marijuana infused products. Make sure you carry your MMJ card with you while buying medical cannabis, otherwise you won't be able to make purchases. If you're unable to find good MMJ dispensaries or pot shops in your area, you can browse online portals. Yes! There are many websites that can help you find nearby MMJ dispensaries with just a few clicks of the mouse. Just make sure to enter the right phrase in the search bar. For example, you can type, San Francisco medical center to locate an MMJ dispensary in SF.
+After obtaining your MMJ card, you can visit a legal pot shop to buy medical marijuana infused products. Make sure you carry your MMJ card with you while buying medical cannabis, otherwise you won't be able to make purchases. If you're unable to find good MMJ dispensaries or pot shops in your area, you can browse online portals. Yes! There are many websites that can help you find nearby MMJ dispensaries with just a few clicks of the mouse. Just make sure to enter the right phrase in the search bar. For example, you can type, [San Francisco Medical Center](http://www.weedinsf.com/) to locate an MMJ dispensary in SF.
 
 Wondering, which website to choose? Well, you should give WeedinSF a try. It's a leading portal that is committed to providing instant access to medical marijuana dispensaries and doctors in SF.
 
